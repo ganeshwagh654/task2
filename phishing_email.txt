@@ -1,0 +1,20 @@
+From: PayPal Support <paypal.support@mail.ru>
+To: user@example.com
+Subject: Urgent: Your Account Has Been Suspended!
+Date: Mon, 4 Aug 2025 08:24:55 -0700
+
+Dear Customer,
+
+We have noticed suspicious activity in your PayPal account. For your protection, we have temporarily suspended your account.
+
+To restore access, please verify your information immediately by clicking the link below:
+
+>> http://paypal-security-alerts-login.com/verify
+
+Failure to do so within 24 hours will result in permanent account suspension.
+
+Sincerely,  
+PayPal Security Team
+
+---------------------------------------------------
+This is an automated message. Please do not reply.
